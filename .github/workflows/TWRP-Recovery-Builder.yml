@@ -16,10 +16,10 @@ on:
       DEVICE_TREE:
         description: 'Custom Recovery Tree' 
         required: true
-        default: 'https://github.com/BeepBoopBopBeep/android_device_motorola_cancunn-Tweaked'
+        default: 'https://github.com/BeepBoopBopBeep/android_device_motorola_cancunn-Tweaked.git'
       DEVICE_TREE_BRANCH:
         description: 'Custom Recovery Tree Branch' 
-        required: true
+        required: false
         default: 'android-12.1'
       DEVICE_PATH:
         description: 'Specify your Device Path' 
@@ -40,8 +40,8 @@ on:
         - vendorboot
       LDCHECK:
         description: 'Path of blobs to check' 
-        required: true
-        default: 'recovery/root/lib/modules'
+        required: false
+        default: 'proprietary-files.txt'
       RECOVERY_TAR:
         description: 'Release Recovery.tar For Samsung devices'
         required: false
